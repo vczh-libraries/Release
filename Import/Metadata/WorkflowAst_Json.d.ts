@@ -485,6 +485,7 @@ export interface IntegerExpression {
 export interface StringExpression {
     $ast: "StringExpression";
     value: string;
+    valueRaw: string;
 }
 
 export interface UnaryExpression {
@@ -622,6 +623,7 @@ export interface NewInterfaceExpression {
 export interface FormatExpression extends VirtualCfeExpression_Common {
     $ast: "FormatExpression";
     value: string;
+    valueRaw: string;
 }
 
 export interface BindExpression extends VirtualCseExpression_Common {

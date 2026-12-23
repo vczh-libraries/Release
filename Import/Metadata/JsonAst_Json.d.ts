@@ -10,6 +10,7 @@ export interface Literal {
 export interface String {
     $ast: "String";
     content: string;
+    contentRaw: string;
 }
 
 export interface Number {
@@ -25,6 +26,7 @@ export interface Array {
 export interface ObjectField {
     $ast: "ObjectField";
     name: string;
+    nameRaw: string;
     value: Node | null;
 }
 
