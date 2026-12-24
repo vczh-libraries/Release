@@ -12,14 +12,14 @@ Download code from [public releases](https://github.com/vczh-libraries/Release/r
 
 ## Synchronized latest releases:
 
-### 1.5.2.2
+### 1.5.2.3
 
-- [Windows](https://github.com/vczh-libraries/Release/releases/tag/1.5.2.2)
-- [macOS](https://github.com/vczh-libraries/iGac/releases/tag/1.5.2.2)
-- [Linux Wayland](https://github.com/vczh-libraries/wGac/releases/tag/1.5.2.2)
-- [GacJS](https://github.com/vczh-libraries/GacJS/releases/tag/1.5.2.2)
+- [Windows](https://github.com/vczh-libraries/Release/releases/tag/1.5.2.3)
+- [macOS](https://github.com/vczh-libraries/iGac/releases/tag/1.5.2.3)
+- [Linux Wayland](https://github.com/vczh-libraries/wGac/releases/tag/1.5.2.3)
+- [GacJS](https://github.com/vczh-libraries/GacJS/releases/tag/1.5.2.3)
 - **Extensions**
-  - [xgSkins](https://github.com/vczh-libraries/xgSkins/releases/tag/1.5.2.2) (additional GacUI skins)
+  - [xgSkins](https://github.com/vczh-libraries/xgSkins/releases/tag/1.5.2.3) (additional GacUI skins)
   - xgCanvas
   - xgEditor
 
